@@ -1,0 +1,11 @@
+# Moves
+
+<kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> use your Pokémon's 4 moves (the diamond on the right shows which ones).
+
+Each move charges before it goes off (the bar) and then cools down (the clock on the diamond). Contact moves run to the target; ranged moves fire from where your Pokémon stands. Your moves pass through your allies, except area moves around the Pokémon (Earthquake, Surf), which hit allies for 75% of the damage. Healing moves cool down for 10 seconds.
+
+In a battle, these keys always belong to your fighter, even with the arrow on another Pokémon.
+
+Riding: if the arrow is on your mount, the mount attacks. With a contact move, it runs to the target by itself and hits, and you get control back on the hit; ranged moves fire from where it stands.
+
+Hold a move key to see on the ground what it will hit, and release to use it. Changed your mind? <kbd>Right Click</kbd> cancels it, without the cooldown. A quick tap uses it right away, as always.
