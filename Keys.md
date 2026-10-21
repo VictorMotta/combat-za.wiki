@@ -1,7 +1,7 @@
 # Keys
 
 All keys can be changed in **Options → Controls → Cobblemon Combat ZA** (or on the "All keys" page of the in-game
-tutorial). Defaults:
+tutorial, where **Delete** leaves an action without a key). Defaults:
 
 | Action | Default key |
 |---|---|

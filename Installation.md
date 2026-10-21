@@ -38,5 +38,4 @@ Java 21 is needed (current launchers already bring it).
 
 ## Known issues
 
-- Some chat messages are still only in Portuguese.
 - Balance is still being tuned.

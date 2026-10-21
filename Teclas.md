@@ -1,7 +1,7 @@
 # Teclas
 
 Todas as teclas dá para mudar em **Opções → Controles → Cobblemon Combat ZA** (ou na página "Todas as teclas" do
-tutorial do jogo). As padrão:
+tutorial do jogo, onde o **Delete** deixa uma ação sem tecla). As padrão:
 
 | Ação | Tecla padrão |
 |---|---|

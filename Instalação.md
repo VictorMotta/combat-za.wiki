@@ -36,5 +36,4 @@ Precisa do Java 21 (os launchers de hoje já trazem).
 
 ## Problemas conhecidos
 
-- Algumas mensagens do chat ainda só existem em português.
 - O balanceamento ainda está sendo ajustado.
