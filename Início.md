@@ -1,8 +1,8 @@
 # Cobblemon Combat ZA
 
-> ⚠️ **BETA: por enquanto, só batalhas contra selvagens.** As batalhas contra treinadores (NPCs) e outros jogadores continuam as do Cobblemon, por turnos.
+> ⚠️ **BETA.** Em tempo real contra os selvagens, os treinadores do RCT (um contra um) e os outros jogadores (duelo Simples). As batalhas em dupla continuam as do Cobblemon, por turnos.
 
-Aqui a batalha contra Pokémon selvagens não é por turnos: é em tempo real, como no Pokémon Legends Z-A. Você comanda o seu Pokémon pelas teclas, e o selvagem luta de volta.
+Aqui a batalha não é por turnos: é em tempo real, como no Pokémon Legends Z-A, contra os selvagens, os treinadores e os outros jogadores. Você comanda o seu Pokémon pelas teclas, e o outro lado luta de volta.
 
 O mesmo guia está no jogo: menu de pausa (Esc) → **Tutorial do Combat ZA**.
 
@@ -31,6 +31,10 @@ Comece pela **[Instalação](Instalação)**.
 - [Itens que reagem](Itens-que-reagem)
 - [Clima](Clima)
 - [Campo e barreiras](Campo-e-barreiras)
+- [Golpes de status](Golpes-de-status)
+- [Treinadores](Treinadores)
+- [Duelo (PvP)](Duelo-PvP)
+- [Habilidades](Habilidades)
 - [Party](A-party)
 - [Waypoints da party](Waypoints-da-party)
 - [A sua tela (layout da HUD)](Layout-da-HUD)

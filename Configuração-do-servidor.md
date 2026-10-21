@@ -6,7 +6,7 @@ ganha as opções novas sozinho. Depois de editar: `/combatza recarregar` (opera
 
 | Opção | Padrão | O que faz |
 |---|---|---|
-| `danoDoSelvagem` | `0.5` | A parte do dano normal (o dos jogos) que os golpes dos selvagens tiram dos Pokémon dos jogadores (de 0 a 5) |
+| `danoDoSelvagem` | `0.75` | A parte do dano normal (o dos jogos) que os golpes dos selvagens tiram dos Pokémon dos jogadores (de 0 a 5) |
 | `danoDosSeusPokemon` | `1.0` | O mesmo para os golpes dos Pokémon dos jogadores nos selvagens (de 0 a 5) |
 | `danoNoJogador` | `"pouco"` | O dano dos golpes dos selvagens em você: `"pouco"` (a metade) ou `"monstro"` (como um monstro do Minecraft do nível dele). Também `/combatza dano pouco` e `/combatza dano monstro` |
 | `chanceDeMirarEmVoce` | `0.2` | Com um Pokémon seu fora, a chance (de 0 a 1) de um golpe de longe do selvagem ir em você |

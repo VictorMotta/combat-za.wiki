@@ -6,6 +6,6 @@ Or press <kbd>; (Ç on Brazilian keyboards)</kbd> to open the party screen: invi
 
 The party fights together: members within 32 blocks join your battle, and the XP of each wild Pokémon is split among you. Players outside your party can't join your battle, and your moves pass through them and their Pokémon. Area moves around the Pokémon (Earthquake) hit yours and the party's for 75% of the damage.
 
-Your party members glow green, even through walls, and show in a small panel on screen: you on top and, below, each one's name and health (the crown is the leader; the swords, whoever is in a battle).
+Your party members glow green, even through walls, and show in a small panel on screen: you on top and, below, each one's name and health (the crown is the leader; the swords, whoever is in a battle). Whoever leaves the game stays in the party: they show greyed out, as offline, and are back in it when they join.
 
 With **Open Parties and Claims** on the server, the party is the Open Parties and Claims one: the same that shares protected land. `/party` and the party screen work with it.

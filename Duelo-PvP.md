@@ -1,0 +1,7 @@
+# Duelo (PvP)
+
+O duelo começa pelo desafio do próprio Cobblemon: olhe para o outro jogador, aperte a tecla de soltar do Cobblemon (R) e, na roda, escolha Batalha → Simples e o Pokémon da frente. Na mesma hora abre a tela do duelo: escolha quantos Pokémon cada um usa, de 1 a 6 (até o menor time com vida dos dois); o outro fica sabendo no chat e aceita pela roda dele. Cada lado usa o Pokémon da frente que escolheu no desafio e os próximos com vida, na ordem do time; só eles saem da bola até o fim. Duplas, Triplas e Multi continuam por turnos, e a regra de nível do desafio (Nível 50/100) não vale no tempo real.
+
+A luta é igual à contra um selvagem: um lutador de cada vez, a troca com o R, as recargas, os itens com a espera, o clima, o campo, os itens segurados, as habilidades e a Mega. Os golpes só pegam nos Pokémon do adversário: atravessam os jogadores, os selvagens, os treinadores e a party de cada um; o foco e as placas mostram só o Pokémon dele. Quando um Pokémon desmaia, o dono manda o próximo; em 15 segundos sem ninguém, o próximo entra sozinho. O desmaiado no duelo não fica caído no chão nem pode ser capturado.
+
+Perde quem fica sem nenhum dos Pokémon escolhidos; quem se afasta mais de 24 blocos do lugar do duelo (o aviso vem antes), sai do jogo ou morre, desiste. Cada Pokémon do adversário que desmaia dá XP a quem lutou contra ele (e ao Compartilhador de Exp.), na mesma conta do selvagem; o servidor pode desligar isso com a opção allowExperienceFromPvP do Cobblemon.

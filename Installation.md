@@ -1,6 +1,6 @@
 # Installation
 
-> ⚠️ **BETA: wild Pokémon battles only (for now).** Battles against trainers (NPCs) and other players still use Cobblemon's normal turn-based battles.
+> ⚠️ **BETA.** Real time against wild Pokémon, RCT trainers (one against one) and other players (Singles duels). Double battles still use Cobblemon's normal turn-based battles.
 
 The mod goes in the `mods` folder of **both the game and the server**, together with the mods it needs.
 

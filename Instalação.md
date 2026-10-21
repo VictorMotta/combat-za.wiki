@@ -1,6 +1,6 @@
 # Instalação
 
-> ⚠️ **BETA: por enquanto, só batalhas contra selvagens.** As batalhas contra treinadores (NPCs) e outros jogadores continuam as do Cobblemon, por turnos.
+> ⚠️ **BETA.** Em tempo real contra os selvagens, os treinadores do RCT (um contra um) e os outros jogadores (duelo Simples). As batalhas em dupla continuam as do Cobblemon, por turnos.
 
 O mod vai na pasta `mods` **do jogo e do servidor**, junto com os mods de que ele precisa.
 

@@ -6,7 +6,7 @@ new options by itself. After editing it, use `/combatza recarregar` (operators) 
 
 | Option | Default | What it does |
 |---|---|---|
-| `danoDoSelvagem` | `0.5` | Share of the usual (games') damage that wild Pokémon moves deal to players' Pokémon (0 to 5) |
+| `danoDoSelvagem` | `0.75` | Share of the usual (games') damage that wild Pokémon moves deal to players' Pokémon (0 to 5) |
 | `danoDosSeusPokemon` | `1.0` | The same for players' Pokémon moves on wild Pokémon (0 to 5) |
 | `danoNoJogador` | `"pouco"` | Damage of wild moves on the player: `"pouco"` (half) or `"monstro"` (like a Minecraft monster of its level). Also `/combatza dano pouco` and `/combatza dano monstro` |
 | `chanceDeMirarEmVoce` | `0.2` | With a Pokémon of yours out, the chance (0 to 1) that a ranged wild move goes at you instead |

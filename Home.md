@@ -1,8 +1,8 @@
 # Cobblemon Combat ZA
 
-> ⚠️ **BETA: wild Pokémon battles only (for now).** Battles against trainers (NPCs) and other players still use Cobblemon's normal turn-based battles.
+> ⚠️ **BETA.** Real time against wild Pokémon, RCT trainers (one against one) and other players (Singles duels). Double battles still use Cobblemon's normal turn-based battles.
 
-Here, battles against wild Pokémon aren't turn-based: they happen in real time, like in Pokémon Legends Z-A. You command your Pokémon with keys, and the wild one fights back.
+Here, battles aren't turn-based: they happen in real time, like in Pokémon Legends Z-A, against wild Pokémon, trainers and other players. You command your Pokémon with keys, and the other side fights back.
 
 The same guide is in the game: pause menu (Esc) → **Combat ZA Tutorial**.
 
@@ -31,6 +31,10 @@ Start with **[Installation](Installation)**.
 - [Items that react](Items-that-react)
 - [Weather](Weather)
 - [Terrain and screens](Terrain-and-screens)
+- [Status moves](Status-moves)
+- [Trainers](Trainers)
+- [Duel (PvP)](Duel-PvP)
+- [Abilities](Abilities)
 - [Party](Party)
 - [Party waypoints](Party-waypoints)
 - [Your screen (HUD layout)](HUD-layout)

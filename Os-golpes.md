@@ -2,10 +2,10 @@
 
 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> usam os 4 golpes do seu Pokémon (o losango à direita mostra quais são).
 
-Cada golpe carrega antes de sair (a barra) e depois descansa (o relógio no losango). Os de contato correm até o alvo; os de longe saem de onde o Pokémon está. Os seus golpes passam pelos seus aliados, menos a área em volta do Pokémon (Terremoto, Surfar), que pega os aliados com 75% do dano. Os golpes que curam descansam 10 segundos.
+Cada golpe carrega antes de sair (a barra) e depois descansa (o relógio no losango). Os de contato correm até o alvo (num alvo no ar, quem voa vai voando, e quem não voa pula até 3 blocos); os de longe saem de onde o Pokémon está. Os seus golpes passam pelos seus aliados, menos a área em volta do Pokémon (Terremoto, Surfar), que pega os aliados com 75% do dano. Nenhum golpe pega nos treinadores (NPCs). Os golpes que curam descansam 10 segundos.
 
 Na batalha, essas teclas são sempre do lutador, mesmo com a setinha em outro Pokémon.
 
 Montado: se a setinha está na montaria, é ela que ataca. Num golpe de contato, ela corre sozinha até o alvo e bate, e o controle volta na pancada; os golpes de longe saem de onde ela está.
 
-Segure a tecla do golpe para ver no chão o que ele vai pegar, e solte para usar. Mudou de ideia? <kbd>Botão direito do mouse</kbd> cancela, sem gastar a recarga. Um toque rápido usa na hora, como sempre.
+Segure a tecla do golpe para ver no chão o que ele vai pegar, e solte para usar. Mudou de ideia? <kbd>Botão direito do mouse</kbd> cancela, sem gastar a recarga. Um toque rápido usa na hora, como sempre. A marcação tem um contorno que aparece em qualquer chão; as cores dela você troca em Esc → Layout da HUD → Cores da prévia.
