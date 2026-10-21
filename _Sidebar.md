@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Keys](Keys)
+- [Server configuration](Server-configuration)
 - [Your team and your partner](Your-team-and-your-partner)
 - [Starting a battle](Starting-a-battle)
 - [Moves](Moves)
@@ -21,12 +22,14 @@
 - [Terrain and screens](Terrain-and-screens)
 - [Party](Party)
 - [Party waypoints](Party-waypoints)
+- [Your screen (HUD layout)](HUD-layout)
 
 **🇧🇷 Português**
 
 - [Início](Início)
 - [Instalação](Instalação)
 - [Teclas](Teclas)
+- [Configuração do servidor](Configuração-do-servidor)
 - [O seu time e o parceiro](O-seu-time-e-o-parceiro)
 - [Começar uma batalha](Começar-uma-batalha)
 - [Os golpes](Os-golpes)
@@ -45,3 +48,4 @@
 - [Campo e barreiras](Campo-e-barreiras)
 - [Party](A-party)
 - [Waypoints da party](Waypoints-da-party)
+- [A sua tela (layout da HUD)](Layout-da-HUD)

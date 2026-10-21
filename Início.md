@@ -14,6 +14,7 @@ Comece pela **[Instalação](Instalação)**.
 
 - [Instalação](Instalação)
 - [Teclas](Teclas)
+- [Configuração do servidor](Configuração-do-servidor)
 - [O seu time e o parceiro](O-seu-time-e-o-parceiro)
 - [Começar uma batalha](Começar-uma-batalha)
 - [Os golpes](Os-golpes)
@@ -32,5 +33,6 @@ Comece pela **[Instalação](Instalação)**.
 - [Campo e barreiras](Campo-e-barreiras)
 - [Party](A-party)
 - [Waypoints da party](Waypoints-da-party)
+- [A sua tela (layout da HUD)](Layout-da-HUD)
 
 🇺🇸 [English version](Home)

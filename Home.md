@@ -14,6 +14,7 @@ Start with **[Installation](Installation)**.
 
 - [Installation](Installation)
 - [Keys](Keys)
+- [Server configuration](Server-configuration)
 - [Your team and your partner](Your-team-and-your-partner)
 - [Starting a battle](Starting-a-battle)
 - [Moves](Moves)
@@ -32,5 +33,6 @@ Start with **[Installation](Installation)**.
 - [Terrain and screens](Terrain-and-screens)
 - [Party](Party)
 - [Party waypoints](Party-waypoints)
+- [Your screen (HUD layout)](HUD-layout)
 
 🇧🇷 [Versão em português](Início)
