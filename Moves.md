@@ -9,3 +9,5 @@ In a battle, these keys always belong to your fighter, even with the arrow on an
 Riding: if the arrow is on your mount, the mount attacks. With a contact move, it runs to the target by itself and hits, and you get control back on the hit; ranged moves fire from where it stands.
 
 Hold a move key to see on the ground what it will hit, and release to use it. Changed your mind? <kbd>Right Click</kbd> cancels it, without the cooldown. A quick tap uses it right away, as always. The marking has an outline that shows on any ground; you can change its colors in Esc → HUD layout → Preview colors.
+
+Aiming helps: the move hits whoever is close to the center of the screen, and small Pokémon get extra room. When a move misses, the reason shows (out of range, something in the way, the target jumped aside...): in battle, in the history; outside battle, on the action bar.

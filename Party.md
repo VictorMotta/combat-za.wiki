@@ -8,4 +8,6 @@ The party fights together: members within 32 blocks join your battle, and the XP
 
 Your party members glow green, even through walls, and show in a small panel on screen: you on top and, below, each one's name and health (the crown is the leader; the swords, whoever is in a battle). Whoever leaves the game stays in the party: they show greyed out, as offline, and are back in it when they join.
 
+To show a spot to your friends, look at it and press <kbd>\</kbd>: for you and your party members in the same world, a yellow mark with your name and the distance shows up there for 15 seconds, with a short sound (with Xaero's, it also shows on the map). One ping per second, up to 160 blocks away.
+
 With **Open Parties and Claims** on the server, the party is the Open Parties and Claims one: the same that shares protected land. `/party` and the party screen work with it.

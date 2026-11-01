@@ -9,3 +9,5 @@ Na batalha, essas teclas são sempre do lutador, mesmo com a setinha em outro Po
 Montado: se a setinha está na montaria, é ela que ataca. Num golpe de contato, ela corre sozinha até o alvo e bate, e o controle volta na pancada; os golpes de longe saem de onde ela está.
 
 Segure a tecla do golpe para ver no chão o que ele vai pegar, e solte para usar. Mudou de ideia? <kbd>Botão direito do mouse</kbd> cancela, sem gastar a recarga. Um toque rápido usa na hora, como sempre. A marcação tem um contorno que aparece em qualquer chão; as cores dela você troca em Esc → Layout da HUD → Cores da prévia.
+
+A mira ajuda: o golpe pega quem está perto do meio da tela, e os Pokémon pequenos têm uma folga maior. Quando um golpe erra, o motivo aparece (fora de alcance, algo no caminho, o alvo pulou para o lado...): na batalha, no histórico; fora dela, na barra de ação.

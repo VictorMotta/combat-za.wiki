@@ -34,6 +34,7 @@ Start with **[Installation](Installation)**.
 - [Status moves](Status-moves)
 - [Trainers](Trainers)
 - [Duel (PvP)](Duel-PvP)
+- [Double battles](Double-battles)
 - [Abilities](Abilities)
 - [Party](Party)
 - [Party waypoints](Party-waypoints)

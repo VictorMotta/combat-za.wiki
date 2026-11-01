@@ -8,4 +8,6 @@ A party luta junta: quem dela estiver a até 32 blocos entra na sua batalha, e o
 
 Os da sua party brilham em verde, até através da parede, e aparecem num quadrinho na tela: você em cima e, embaixo, o nome e a vida de cada um (a coroa é o líder; as espadas, quem está numa batalha). Quem sai do jogo continua na party: aparece apagado, como offline, e volta para ela ao entrar.
 
+Para mostrar um lugar aos amigos, olhe para ele e aperte <kbd>\</kbd>: para você e para os da sua party no mesmo mundo, aparece ali uma marca amarela com o seu nome e a distância, por 15 segundos, com um som curto (com o Xaero, ela também aparece no mapa). Um sinal por segundo, a até 160 blocos de você.
+
 Com o **Open Parties and Claims** no servidor, a party é a dele: a mesma que divide o terreno protegido. O `/party` e a tela da party mexem nela.

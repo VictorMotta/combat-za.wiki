@@ -34,6 +34,7 @@ Comece pela **[Instalação](Instalação)**.
 - [Golpes de status](Golpes-de-status)
 - [Treinadores](Treinadores)
 - [Duelo (PvP)](Duelo-PvP)
+- [Batalhas em dupla](Batalhas-em-dupla)
 - [Habilidades](Habilidades)
 - [Party](A-party)
 - [Waypoints da party](Waypoints-da-party)
