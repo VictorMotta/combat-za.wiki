@@ -2,7 +2,7 @@
 
 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> use your Pokémon's 4 moves (the diamond on the right shows which ones).
 
-Each move charges before it goes off (the bar) and then cools down (the clock on the diamond). Contact moves run to the target (on a target in the air, flyers fly to it, and the others jump up to 3 blocks); ranged moves fire from where your Pokémon stands. Your moves pass through your allies, except area moves around the Pokémon (Earthquake, Surf), which hit allies for 75% of the damage. No move ever hits NPCs (trainers, villagers, merchants): moves pass through them to the target. Healing moves cool down for 10 seconds.
+Each move charges before it goes off (the bar) and then cools down (the clock on the diamond). Contact moves run to the target (on a target in the air, flyers fly to it, and the others jump up to 3 blocks); ranged moves only fire with your Pokémon seeing the target (no wall in between) and within 10 blocks of it: farther away or without sight, it walks toward the target first (if it can't get there in 3 seconds, the move doesn't go off and doesn't cool down). Your moves pass through your allies, except area moves around the Pokémon (Earthquake, Surf), which hit allies for 75% of the damage. No move ever hits NPCs (trainers, villagers, merchants): moves pass through them to the target. Healing moves cool down for 10 seconds.
 
 In a battle, these keys always belong to your fighter, even with the arrow on another Pokémon.
 

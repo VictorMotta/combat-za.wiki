@@ -2,7 +2,7 @@
 
 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> usam os 4 golpes do seu Pokémon (o losango à direita mostra quais são).
 
-Cada golpe carrega antes de sair (a barra) e depois descansa (o relógio no losango). Os de contato correm até o alvo (num alvo no ar, quem voa vai voando, e quem não voa pula até 3 blocos); os de longe saem de onde o Pokémon está. Os seus golpes passam pelos seus aliados, menos a área em volta do Pokémon (Terremoto, Surfar), que pega os aliados com 75% do dano. Nenhum golpe pega em NPCs (treinadores, aldeões, mercadores): os golpes atravessam e seguem até o alvo. Os golpes que curam descansam 10 segundos.
+Cada golpe carrega antes de sair (a barra) e depois descansa (o relógio no losango). Os de contato correm até o alvo (num alvo no ar, quem voa vai voando, e quem não voa pula até 3 blocos); os de longe só saem com o Pokémon vendo o alvo (sem parede no meio) e a até 10 blocos dele: mais longe ou sem ver, ele anda até o alvo antes de soltar (se não achar em 3 segundos, o golpe não sai e não descansa). Os seus golpes passam pelos seus aliados, menos a área em volta do Pokémon (Terremoto, Surfar), que pega os aliados com 75% do dano. Nenhum golpe pega em NPCs (treinadores, aldeões, mercadores): os golpes atravessam e seguem até o alvo. Os golpes que curam descansam 10 segundos.
 
 Na batalha, essas teclas são sempre do lutador, mesmo com a setinha em outro Pokémon.
 
