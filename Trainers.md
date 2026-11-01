@@ -7,3 +7,5 @@ The trainer's Pokémon only attacks your Pokémon (never you or NPCs), doesn't r
 Winning counts for RCT just like a turn-based battle: the series, the level cap and the reward. Losing (all your Pokémon fainted) or walking 24 blocks away from the trainer (with a warning at 16) counts as a defeat.
 
 During a fight against a trainer, a wild Pokémon passing by doesn't get in the way: its moves don't hit you or your Pokémon, and your moves pass through it.
+
+The trainer's Pokémon fights close to them (within 10 blocks), always somewhere it can see the trainer (in a gym, it doesn't leave the hall), and looks for a spot where it can see your Pokémon, without hiding behind walls. During any battle, the healing machine doesn't work.

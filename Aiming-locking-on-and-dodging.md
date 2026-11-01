@@ -6,4 +6,6 @@ Moves go where you are looking. Aimed at a wild Pokémon, flying moves curve aft
 
 The wild Pokémon attacks you too: the colored bar above it warns you of the incoming move. Press <kbd>Shift</kbd> twice, quickly, to roll and dodge (or <kbd>Roll</kbd> (no default key: set it in Options → Controls → Cobblemon Combat ZA)).
 
-While locked on (<kbd>G</kbd>), holding the key of a ranged or area move shows a blue circle on the ground: move the mouse to choose where your Pokémon will use the move from. When you release the key, it goes there (it has up to 5 seconds) and attacks; if it can't see the target from there, it still walks until it does. Red = it cannot see the target from there.
+While locked on (<kbd>G</kbd>), holding the key of a ranged or area move shows a blue circle on the ground: move the mouse up for it to get closer to the target and down to stay farther away; sideways, it circles the target (the camera stays still). When you release the key, it goes there (it has up to 5 seconds) and attacks; if it can't see the target from there, it still walks until it does. Red = it cannot see the target from there.
+
+Against trainers and in duels, the battle starts already locked on to the opponent's Pokémon. In Esc → HUD Layout, the lock-on button chooses how the key works: press to toggle (lock and release) or hold (the lock stays while you hold the key).

@@ -7,3 +7,5 @@ O Pokémon do treinador só ataca os seus Pokémon (nunca você nem os NPCs), n�
 Vencer conta para o RCT como na batalha por turnos: a série, o limite de nível e o prêmio. Perder (todos os seus Pokémon desmaiados) ou se afastar 24 blocos do treinador (aos 16, um aviso) conta como derrota.
 
 Durante a luta contra um treinador, um selvagem que passa perto não atrapalha: o golpe dele não pega em você nem nos seus Pokémon, e os seus golpes passam por ele.
+
+O Pokémon do treinador luta perto dele (a até 10 blocos), sempre num lugar de onde vê o treinador (no ginásio, não sai do salão), e procura um ponto de onde vê o seu Pokémon, sem se esconder atrás de paredes. Durante qualquer batalha, a mesa de cura não funciona.
